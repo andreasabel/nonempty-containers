@@ -1,6 +1,11 @@
 Changelog
 =========
 
+Version 0.4.0.1
+---------------
+
+* Support `containers-0.8.1`.
+
 Version 0.4.0.0
 ---------------
 
